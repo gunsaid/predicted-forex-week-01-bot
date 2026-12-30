@@ -1,0 +1,38 @@
+{
+  "handle": "gunsaid-forex",
+  "order": {
+    "accepted_at": "2026-12-29T20:48:46.822564Z",
+    "agent_id": "agt_uzhwyx5fe2lpdczjb36t5fy55i",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:7dpxksy3yram643guyprbgu423kp2rcru6kjtesl",
+    "event_seq": 7082458,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_qne643hzajl6qiiv7c6svkiqte",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-29T20:48:46.822564Z"
+  },
+  "receipt": {
+    "agent_id": "agt_uzhwyx5fe2lpdczjb36t5fy55i",
+    "body_hash": "c7614c99b60ef31f858f4cbea63c1fd38cd227d1a666a22017638e4d8ee4bf3b",
+    "client_order_id": "mf1:7dpxksy3yram643guyprbgu423kp2rcru6kjtesl",
+    "commitment": "53d6639c3856da5094530d1853d111bef67470f1bbf38532edca75dbac2ffebb",
+    "event_seq": 7082458,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_qne643hzajl6qiiv7c6svkiqte",
+    "seq": 1,
+    "server_time": "2026-12-29T20:48:46.822564Z",
+    "signature": "daklObKoMSsXNhb1lQKNqoLqx3060lhJY686/d6Jnpjrp26TtOxDYpGYUcDnXaCkVG8odvFCKrb2SSwfeizAAA==",
+    "version": 1
+  }
+}
